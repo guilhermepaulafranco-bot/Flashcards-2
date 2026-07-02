@@ -1,0 +1,39 @@
+# FlashEdu - Flashcards Interativos
+
+Um site educativo bonito e interativo para estudar com flashcards de Física, Química e Curiosidades Científicas.
+
+## Como usar
+
+1. Coloque os seguintes arquivos na **mesma pasta**:
+   - `index.html`
+   - `styles.css`
+   - `script.js`
+   - `README.md` (este arquivo)
+
+2. Abra o arquivo **`index.html`** no seu navegador (Chrome, Firefox, Edge...).
+
+## Funcionalidades
+
+- Design limpo com fundo branco e azul
+- Cards com efeito de virada 3D (clique para virar)
+- Filtros por categoria (Física, Química, Curiosidades)
+- Aulas reais e curiosidades
+- Imagens ilustrativas em cada card
+- Botão para adicionar novos flashcards
+
+## Personalização
+
+- Para adicionar mais cards → edite o arquivo `script.js`
+- Mudar cores → edite o arquivo `styles.css`
+- Trocar imagens → mude os links no `script.js`
+
+## Tecnologias usadas
+
+- HTML5
+- CSS3 (com animações modernas)
+- JavaScript (sem frameworks)
+
+---
+
+**Divirta-se aprendendo!** 📚✨
+Criado com ❤️ por Grok
