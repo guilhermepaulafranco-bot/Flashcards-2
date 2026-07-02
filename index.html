@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlashEdu - Flashcards Interativos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">📚 FlashEdu</div>
+            <ul class="nav-links">
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Física</a></li>
+                <li><a href="#">Química</a></li>
+                <li><a href="#">Curiosidades</a></li>
+                <li><a href="#">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Flashcards Interativos</h1>
+        <p>Aprenda Física, Química e muito mais de forma divertida. Clique nos cards para virar!</p>
+        
+        <div class="categories">
+            <button class="category-btn active" onclick="filterCategory('all')">Todos</button>
+            <button class="category-btn" onclick="filterCategory('fisica')">Física</button>
+            <button class="category-btn" onclick="filterCategory('quimica')">Química</button>
+            <button class="category-btn" onclick="filterCategory('curiosidade')">Curiosidades</button>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="flashcards-grid" id="flashcards-grid"></div>
+    </div>
+
+    <footer>
+        <p>FlashEdu © 2026 - Aprendizado interativo</p>
+        <button class="btn" onclick="addNewCard()">+ Novo Flashcard</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
